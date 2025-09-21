@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "613250359442",
+    "project_id": "shopsmartadmin-e205b",
+    "storage_bucket": "shopsmartadmin-e205b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613250359442:android:63ec5904d0ed48d37d464b",
+        "android_client_info": {
+          "package_name": "com.example.e_commerce_and_admin_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "613250359442-eu33js31pvo57onvjb0kprrlv23nlpr9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.e_commerce_and_admin_app",
+            "certificate_hash": "e5601556c7422c2890ca9802e10d8f8b0923ab76"
+          }
+        },
+        {
+          "client_id": "613250359442-vkt1ef1v375gjgve7i53agvkk5dttae9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC67JG4zeg6n86qgHMl_PLYY7kFrle87mQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "613250359442-vkt1ef1v375gjgve7i53agvkk5dttae9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "613250359442-dlcpua6jc43keau801dl9mfsqbj76s6j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.shopSmartAdmin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613250359442:android:541ac108604fbdf07d464b",
+        "android_client_info": {
+          "package_name": "com.example.shop_smart_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "613250359442-vkt1ef1v375gjgve7i53agvkk5dttae9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC67JG4zeg6n86qgHMl_PLYY7kFrle87mQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "613250359442-vkt1ef1v375gjgve7i53agvkk5dttae9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "613250359442-dlcpua6jc43keau801dl9mfsqbj76s6j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.shopSmartAdmin"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
